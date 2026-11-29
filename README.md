@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- There is no Esc key on Mario's keyboard, because no one escapes Mario.
-- Mario writes code that optimizes itself.
-- Mario never gets compiler errors, the language changes itself to accommodate Mario.
+- Mario can store the value 256 in one byte
+- Mario never gets a syntax error. Instead, the language gets an DoesNotConformToMario error.
+- When Mario point to NULL, Null scares.
 
 ---
 
 ### German Wisdom
-> Wenn man gut sitzt, braucht man keinen Standpunkt.
+> Jeder Bürger wird zum Wurm, sieht er eine Unifurm.
 
 ---
 
