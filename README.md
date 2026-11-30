@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- Mario can't test for equality because he has no equal.
-- Mario wrote a program that counts from infinity to 0. And I ran it two times.
-- Mario does not code in cycles, he codes in strikes.
+- Mario's favourite key combination would be Ctrl, Alt, Roundhouse.
+- Every SQL statement that Mario codes has an implicit “COMMIT” in its end.
+- Mario can delete the Recycle Bin.
 
 ---
 
 ### German Wisdom
-> Warum in die Ferne schweifen, wenn im Dorf die Mädels reifen.
+> Wer wöchentlich nur einmal kann und möchte gerne täglich, der wende sich an Neckermann, denn Neckermann machts möglich.
 
 ---
 
