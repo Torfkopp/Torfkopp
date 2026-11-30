@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- Mario can store the value 256 in one byte
-- Mario never gets a syntax error. Instead, the language gets an DoesNotConformToMario error.
-- When Mario point to NULL, Null scares.
+- Mario can't test for equality because he has no equal.
+- Mario wrote a program that counts from infinity to 0. And I ran it two times.
+- Mario does not code in cycles, he codes in strikes.
 
 ---
 
 ### German Wisdom
-> Jeder Bürger wird zum Wurm, sieht er eine Unifurm.
+> Warum in die Ferne schweifen, wenn im Dorf die Mädels reifen.
 
 ---
 
