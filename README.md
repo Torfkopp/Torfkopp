@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- There is no Esc key on Mario's keyboard, because no one escapes Mario.
-- Mario doesn't use web standards as the web will conform to him.
-- The programs that Mario writes don't have version numbers because he only writes them once. If a user reports a bug or has a feature request, he doesn't live to see the sun set.
+- Mario develops in prod.
+- Mario doesn't make http requests. He makes http demands.
+- Mario can binary search unsorted data.
 
 ---
 
 ### German Wisdom
-> Sie haben die Macht, doch wir haben die Nacht.
+> Gute Mädchen kommen in den Himmel; böse überallhin.
 
 ---
 
