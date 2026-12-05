@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- If Mario was such a great programmer he would come here and smash my face against my bhdhanidu #_evwvs udna bduwbw hdjaknd vsikala ivghhs bdjauyvs jfjysgva
-- Mario wrote a program that counts from infinity to 0. And I ran it two times.
-- Mario writes code that optimizes itself.
+- Mario can store the value 256 in one byte
+- The compiler fixes its own mistakes and never warns Mario about anything.
+- Mario does not need to know about class factory pattern. He can instantiate interfaces.
 
 ---
 
 ### German Wisdom
-> Hier spraye ich und kann nicht anders.
+> Arbeit macht Spaß; aber wer kann schon Spaß vertragen?
 
 ---
 
