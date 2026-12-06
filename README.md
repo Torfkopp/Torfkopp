@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- Mario can access the DB from the UI.
-- Mario can compile syntax errors.
-- Mario doesn't have disk latency because the hard drive knows to hurry the hell up.
+- Mario writes code that optimizes itself.
+- Weird, it always works on Mario's machine.
+- The programs that Mario writes don't have version numbers because he only writes them once. If a user reports a bug or has a feature request, he doesn't live to see the sun set.
 
 ---
 
 ### German Wisdom
-> Was du heute kannst besorgen, brauchst du morgen nicht zu borgen.
+> Müde und satt, wie schön is dat.
 
 ---
 
