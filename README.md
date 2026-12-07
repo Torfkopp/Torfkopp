@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- Mario can access the DB from the UI.
-- Mario doesn't have disk latency because the hard drive knows to hurry the hell up.
-- Every SQL statement that Mario codes has an implicit “COMMIT” in its end.
+- Mario CAN divide by 0.
+- When Mario declares arrays, they are all of infinite size, because Mario knows no bounds.
+- Weird, it always works on Mario's machine.
 
 ---
 
 ### German Wisdom
-> Schützt die Glühbirnen vor dem Lampenfieber.
+> Planung ist der Ersatz des Zufalls durch den Irrtum.
 
 ---
 
