@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- Mario never gets compiler errors, the language changes itself to accommodate Mario.
-- When Mario drops a table it's bloody but silent.
-- Mario develops in prod.
+- The programs that Mario writes don't have version numbers because he only writes them once. If a user reports a bug or has a feature request, he doesn't live to see the sun set.
+- Mario can compile syntax errors.
+- Mario programs do not accept input.
 
 ---
 
 ### German Wisdom
-> Vor den Baum, mit einem Knall, flog der Specht, denn er war prall.
+> Die größte Offenbarung ist die Galle. (G. Stein)
 
 ---
 
