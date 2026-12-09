@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- Mario does not need to know about class factory pattern. He can instantiate interfaces.
-- It can't be though because Mario' keyboard doesn't have a Ctrl key.  NOTHING controls Mario.
-- Mario hosting is 105% uptime guaranteed.
+- Mario never gets compiler errors, the language changes itself to accommodate Mario.
+- When Mario drops a table it's bloody but silent.
+- Mario develops in prod.
 
 ---
 
 ### German Wisdom
-> Wer trinkt, schadet dem Durst.
+> Vor den Baum, mit einem Knall, flog der Specht, denn er war prall.
 
 ---
 
