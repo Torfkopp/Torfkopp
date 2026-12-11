@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- Mario can read all encrypted data, because nothing can hide from Mario.
-- Mario never gets a syntax error.  Instead, the language gets an DoesNotConformToMario error.
-- The compiler fixes its own mistakes and never warns Mario about anything.
+- When Mario declares arrays, they are all of infinite size, because Mario knows no bounds.
+- Mario can't test for equality because he has no equal.
+- Mario hosting is 105% uptime guaranteed.
 
 ---
 
 ### German Wisdom
-> Literatur - Sekundärliteratur - Tertiärliteratur - Makulatur.
+> Je weniger Haare man hat, desto mehr Gesicht muss man waschen.
 
 ---
 
