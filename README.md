@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- Mario plugs in USB sticks perfectly the first time every time
-- Mario can delete the Recycle Bin.
+- Mario doesn't need a debugger, he just stares down the bug until the code confesses.
+- To Mario, everything contains a vulnerability.
 - When Mario throws an exception it's either across the room or out the window.
 
 ---
 
 ### German Wisdom
-> Wer Glauben schenkt, ist ihn los.
+> Rote Haare, Sommersprossen sind die besten Bettgenossen.
 
 ---
 
