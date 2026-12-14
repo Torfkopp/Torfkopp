@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- Mario doesn't need a debugger, he just stares down the bug until the code confesses.
-- To Mario, everything contains a vulnerability.
-- When Mario throws an exception it's either across the room or out the window.
+- Mario CAN divide by 0.
+- Mario can store the value 256 in one byte
+- Mario never has to use the -f option when deleting files.
 
 ---
 
 ### German Wisdom
-> Rote Haare, Sommersprossen sind die besten Bettgenossen.
+> Weil die Klugen nachgeben, regieren Deppen die Welt.
 
 ---
 
