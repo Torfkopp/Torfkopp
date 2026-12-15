@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- Mario CAN divide by 0.
-- Mario can store the value 256 in one byte
-- Mario never has to use the -f option when deleting files.
+- To Mario, everything contains a vulnerability.
+- Mario hosting is 105% uptime guaranteed.
+- Mario doesn't need to use AJAX because pages are too afraid to postback.
 
 ---
 
 ### German Wisdom
-> Weil die Klugen nachgeben, regieren Deppen die Welt.
+> Ehe = errare humanum est.
 
 ---
 
