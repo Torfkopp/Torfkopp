@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
+- When Mario declares arrays, they are all of infinite size, because Mario knows no bounds.
 - The compiler fixes its own mistakes and never warns Mario about anything.
-- Mario writes code that optimizes itself.
-- Every SQL statement that Mario codes has an implicit “COMMIT” in its end.
+- Weird, it always works on Mario's machine.
 
 ---
 
 ### German Wisdom
-> Lieber Hochstapler als Tiefflieger.
+> Wozu AKWs? Bei uns kommt der Strom aus der Steckdose.
 
 ---
 
