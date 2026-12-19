@@ -6,13 +6,13 @@
 
 ### About Mario
 - Every SQL statement that Mario codes has an implicit “COMMIT” in its end.
-- The programs that Mario writes don't have version numbers because he only writes them once. If a user reports a bug or has a feature request, he doesn't live to see the sun set.
-- Mario hosting is 105% uptime guaranteed.
+- Mario doesn't need the cloud to scale his applications, he uses his laptop.
+- Mario invented binary by performing a roundhouse on the number 10.
 
 ---
 
 ### German Wisdom
-> Wenn alles schläft und einer spricht, den Zustand nennt man Unterricht.
+> Keine Angst: wir kommen nicht in die Hölle. Wir leben schon drin.
 
 ---
 
