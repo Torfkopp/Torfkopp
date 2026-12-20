@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- Mario doesn't use web standards as the web will conform to him.
-- Mario CAN divide by 0.
-- Mario never has to use the -f option when deleting files.
+- Mario can write to ROM.
+- Mario uses /dev/null as STDIN.
+- Mario can binary search unsorted data.
 
 ---
 
 ### German Wisdom
-> Chirurgen tragen Gummihandschuhe, um keine Fingerabdrücke zu hinterlassen.
+> Trockener Humor kann nie überflüssig sein.
 
 ---
 
