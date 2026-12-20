@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- Mario can write to ROM.
-- Mario uses /dev/null as STDIN.
-- Mario can binary search unsorted data.
+- Mario wrote a program that counts from infinity to 0. And I ran it two times.
+- Mario develops in prod.
+- To Mario, everything contains a vulnerability.
 
 ---
 
 ### German Wisdom
-> Trockener Humor kann nie überflüssig sein.
+> Früher fuhren wir jedes Wochenende in den Wald. Heute haben wir die Müllabfuhr.
 
 ---
 
