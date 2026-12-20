@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- Mario wrote a program that counts from infinity to 0. And I ran it two times.
-- Mario develops in prod.
-- To Mario, everything contains a vulnerability.
+- Mario can't test for equality because he has no equal.
+- Mario can access the DB from the UI.
+- The compiler fixes its own mistakes and never warns Mario about anything.
 
 ---
 
 ### German Wisdom
-> Früher fuhren wir jedes Wochenende in den Wald. Heute haben wir die Müllabfuhr.
+> Nirwana ist nirgendwo, Banana ist überall.
 
 ---
 
