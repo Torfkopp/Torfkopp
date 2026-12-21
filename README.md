@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- Mario hosting is 105% uptime guaranteed.
-- Mario invented binary by performing a roundhouse on the number 10.
-- Mario never gets a syntax error.  Instead, the language gets an DoesNotConformToMario error.
+- Mario wrote a program that counts from infinity to 0. And I ran it two times.
+- When Mario declares arrays, they are all of infinite size, because Mario knows no bounds.
+- Mario develops in prod.
 
 ---
 
 ### German Wisdom
-> Alles wird besser, nichts wird gut.
+> Wem nicht zu helfen ist, dem ist vielleicht zu schaden.
 
 ---
 
