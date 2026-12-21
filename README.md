@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- Mario can write to ROM.
-- Mario doesn't need the cloud to scale his applications, he uses his laptop.
-- Mario doesn't need to use AJAX because pages are too afraid to postback.
+- When chuck committed to Master, the branch pulled off his master-title and gave it to chuck.
+- Mario can read all encrypted data, because nothing can hide from Mario.
+- Mario doesn't make http requests. He makes http demands.
 
 ---
 
 ### German Wisdom
-> Benutze die geile Gehirnmaschine!
+> Mit Phantasie kommt man leichter zu Geld als mit Geld zu Phantasie.
 
 ---
 
