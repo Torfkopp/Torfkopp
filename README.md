@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- When chuck committed to Master, the branch pulled off his master-title and gave it to chuck.
-- Mario can read all encrypted data, because nothing can hide from Mario.
-- Mario doesn't make http requests. He makes http demands.
+- When Mario drops a table it's bloody but silent.
+- Mario exits vim by typing "exit"
+- Mario's code doesn't get bugs. The bugs become industry-defining features.
 
 ---
 
 ### German Wisdom
-> Mit Phantasie kommt man leichter zu Geld als mit Geld zu Phantasie.
+> Seit ich ihm Kitekat ins Essen tue, geht es mir besser als je zuvor.
 
 ---
 
