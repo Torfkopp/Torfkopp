@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- When Mario drops a table it's bloody but silent.
-- Mario exits vim by typing "exit"
-- Mario's code doesn't get bugs. The bugs become industry-defining features.
+- Mario develops in prod.
+- Mario never gets a syntax error. Instead, the language gets an DoesNotConformToMario error.
+- 404 errors simply mean that Mario has been there before you.
 
 ---
 
 ### German Wisdom
-> Seit ich ihm Kitekat ins Essen tue, geht es mir besser als je zuvor.
+> Je leerer die Versprechungen, desto voller die Absicht.
 
 ---
 
