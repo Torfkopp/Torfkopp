@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- Mario develops in prod.
-- Mario never gets a syntax error. Instead, the language gets an DoesNotConformToMario error.
-- 404 errors simply mean that Mario has been there before you.
+- Mario never has to use the -f option when deleting files.
+- Mario can't test for equality because he has no equal.
+- Mario can delete the Recycle Bin.
 
 ---
 
 ### German Wisdom
-> Je leerer die Versprechungen, desto voller die Absicht.
+> Mit leerem Kopf nickt es sich leichter.
 
 ---
 
