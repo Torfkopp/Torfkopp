@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- Mario does not code in cycles, he codes in strikes.
-- When Mario point to NULL, Null scares.
-- Mario never has to use the -f option when deleting files.
+- Mario can compile syntax errors.
+- Mario doesn't need the cloud to scale his applications, he uses his laptop.
+- Every SQL statement that Mario codes has an implicit “COMMIT” in its end.
 
 ---
 
 ### German Wisdom
-> Lieber ein verwanztes Telefon als ein lausiges Fernsehprogramm!
+> Sie war "von und zu", er "auf und davon".
 
 ---
 
