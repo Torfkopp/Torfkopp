@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- Mario can compile syntax errors.
-- Mario doesn't need the cloud to scale his applications, he uses his laptop.
-- Every SQL statement that Mario codes has an implicit “COMMIT” in its end.
+- When Mario drops a table it's bloody but silent.
+- Mario's Internet connection is faster upstream than downstream because even data has more incentive to run from him than to him.
+- When Mario throws exceptions, it's across the room.
 
 ---
 
 ### German Wisdom
-> Sie war "von und zu", er "auf und davon".
+> Wie man sich füttert, so wiegt man.
 
 ---
 
