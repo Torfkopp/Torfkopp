@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
+- Mario does not code in cycles, he codes in strikes.
+- When Mario point to NULL, Null scares.
 - Mario never has to use the -f option when deleting files.
-- Mario can't test for equality because he has no equal.
-- Mario can delete the Recycle Bin.
 
 ---
 
 ### German Wisdom
-> Mit leerem Kopf nickt es sich leichter.
+> Lieber ein verwanztes Telefon als ein lausiges Fernsehprogramm!
 
 ---
 
