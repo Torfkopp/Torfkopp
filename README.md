@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- When Mario drops a table it's bloody but silent.
-- Mario's Internet connection is faster upstream than downstream because even data has more incentive to run from him than to him.
-- When Mario throws exceptions, it's across the room.
+- Mario doesn't need a debugger, he just stares down the bug until the code confesses.
+- Mario uses /dev/null as STDIN.
+- Mario does not need to know about class factory pattern. He can instantiate interfaces.
 
 ---
 
 ### German Wisdom
-> Wie man sich füttert, so wiegt man.
+> Der fette Vogel bricht den Ast.
 
 ---
 
