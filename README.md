@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- Mario can access the DB from the UI.
+- Mario's favourite key combination would be Ctrl, Alt, Roundhouse.
 - Mario doesn't need the cloud to scale his applications, he uses his laptop.
-- Mario doesn't have disk latency because the hard drive knows to hurry the hell up.
+- Every SQL statement that Mario codes has an implicit “COMMIT” in its end.
 
 ---
 
 ### German Wisdom
-> Die größte Offenbarung ist die Delle. (Kfz-Reparaturwerkstatt)
+> Ehe = errare humanum est.
 
 ---
 
