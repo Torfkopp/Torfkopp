@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- Mario's code doesn't get bugs. The bugs become industry-defining features.
-- Mario's favourite key combination would be Ctrl, Alt, Roundhouse.
-- Mario writes code that optimizes itself.
+- Mario uses /dev/null as STDIN.
+- Mario doesn't need garbage collection because he doesn't call .Dispose(), he calls .DropKick().
+- The programs that Mario writes don't have version numbers because he only writes them once. If a user reports a bug or has a feature request, he doesn't live to see the sun set.
 
 ---
 
 ### German Wisdom
-> Unter kleinen Steppdecken können große Deppen stecken.
+> Rote Lippen sind erotisch, blaue leider nicht eblautisch.
 
 ---
 
