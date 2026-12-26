@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
+- Mario's code doesn't get bugs. The bugs become industry-defining features.
 - Mario's favourite key combination would be Ctrl, Alt, Roundhouse.
-- Mario doesn't need the cloud to scale his applications, he uses his laptop.
-- Every SQL statement that Mario codes has an implicit “COMMIT” in its end.
+- Mario writes code that optimizes itself.
 
 ---
 
 ### German Wisdom
-> Ehe = errare humanum est.
+> Unter kleinen Steppdecken können große Deppen stecken.
 
 ---
 
