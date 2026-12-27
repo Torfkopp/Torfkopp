@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- It can't be though because Mario' keyboard doesn't have a Ctrl key.  NOTHING controls Mario.
-- Mario can store the value 256 in one byte
-- Mario can delete the Recycle Bin.
+- Mario never gets a syntax error.  Instead, the language gets an DoesNotConformToMario error.
+- Mario never gets a syntax error. Instead, the language gets an DoesNotConformToMario error.
+- Mario doesn't program with a keyboard. He stares the computer down until it does what he wants.
 
 ---
 
 ### German Wisdom
-> Rettet die Tierwelt, tragt keine Pudelmützen.
+> Macht der Blechknopf plötzlich peng, waren deine Jeans zu eng.
 
 ---
 
