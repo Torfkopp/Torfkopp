@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- Mario programs occupy 150% of CPU, even when they are not executing.
-- Mario doesn't need a password to access your system, the system simply gives him access.
-- Mario doesn't use web standards as the web will conform to him.
+- Mario doesn't need to use AJAX because pages are too afraid to postback.
+- When Mario throws an exception it's either across the room or out the window.
+- Mario does not need to know about class factory pattern. He can instantiate interfaces.
 
 ---
 
 ### German Wisdom
-> Wenn eine Schraube locker ist, hat das Leben etwas mehr Spiel.
+> Erst grübeln, dann dübeln.
 
 ---
 
