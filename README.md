@@ -5,14 +5,14 @@
 ---
 
 ### About Mario
-- Mario can access the DB from the UI.
-- Mario doesn't have disk latency because the hard drive knows to hurry the hell up.
-- Mario's favourite key combination would be Ctrl, Alt, Roundhouse.
+- Mario doesn't make http requests. He makes http demands.
+- Mario doesn't need a debugger, he just stares down the bug until the code confesses.
+- When Mario declares arrays, they are all of infinite size, because Mario knows no bounds.
 
 ---
 
 ### German Wisdom
-> Die meisten Menschen werden kleiner, wenn man sie unter die Lupe nimmt.
+> Kein Fachmann ohne Flachmann.
 
 ---
 
